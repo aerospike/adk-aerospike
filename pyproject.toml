@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "adk-aerospike"
-version = "0.1.0"
+version = "0.1.1"
 description = "Aerospike-backed Session, Memory, and Artifact services for Google Agent Development Kit (ADK)."
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -38,9 +38,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/aerospike-community/adk-aerospike"
-Repository = "https://github.com/aerospike-community/adk-aerospike"
-Issues = "https://github.com/aerospike-community/adk-aerospike/issues"
+Homepage = "https://github.com/aerospike/adk-aerospike"
+Repository = "https://github.com/aerospike/adk-aerospike"
+Issues = "https://github.com/aerospike/adk-aerospike/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/adk_aerospike"]

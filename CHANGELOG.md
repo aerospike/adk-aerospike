@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-18
+
+### Changed
+
+- Releases now go through JFrog and the org's artifact-publisher instead of publishing straight to PyPI from this repo. No change to the package itself.
+- Project links in the package metadata point at `aerospike/adk-aerospike`.
+
+### Fixed
+
+- Session writes under heavy concurrency no longer fail with `MaxErrorRateExceeded`: it is now retried like `DeviceOverload`, the overload retry budget is 10 attempts (about 10 s worst case), and the client error-rate window is widened for bursty segment appends.
+
 ## [0.1.0] - 2026-06-22
 
 ### Changed
