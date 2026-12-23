@@ -4,8 +4,37 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
+      exclude:
+        - aerospike/shared-workflows*
+    groups:
+      shared-workflows:
+        patterns:
+          - aerospike/shared-workflows*
+      actions:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: pip
-    directory: /benchmarks
+    directories:
+      - /
+      - /benchmarks
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
